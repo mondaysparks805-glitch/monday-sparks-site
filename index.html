@@ -100,7 +100,7 @@ p{margin:0}
 .live-head{justify-content:flex-start;align-items:center;gap:clamp(16px,3vw,40px)}
 
 /* ---------- singles ---------- */
-.singles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2.4vw,32px)}
+.singles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(16px,2.4vw,32px)}
 .single{text-decoration:none;display:grid;gap:14px}
 .sleeve{position:relative;aspect-ratio:1/1;max-width:100%}
 .disc{position:absolute;top:4%;left:4%;width:92%;height:92%;border-radius:50%;
@@ -117,6 +117,7 @@ p{margin:0}
 .credit{margin-top:clamp(28px,4vw,44px);display:flex;gap:16px;align-items:flex-start;max-width:72ch;color:#c9ccd6}
 .credit a{color:var(--yellow);font-weight:600;white-space:nowrap}
 .credit .label{color:var(--yellow);white-space:nowrap;padding-top:3px}
+@media (max-width:1100px){.singles{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:760px){.singles{grid-template-columns:1fr;max-width:440px}}
 
 
@@ -127,6 +128,7 @@ p{margin:0}
 .musique[data-tone="rush"]{background:#2C4C93;--tone-2:#3E63B5}
 .musique[data-tone="sparks"]{background:#5E1916;--tone-2:#7E2420}
 .musique[data-tone="insane"]{background:#25135F;--tone-2:#3F239A}
+.musique[data-tone="phoenix"]{background:#4A3F39;--tone-2:#75655B}
 .musique[data-tone] .sec-head p,.musique[data-tone] .credit{color:#e8eaf2}
 @media (prefers-reduced-motion:no-preference){.musique .blobs path{animation:drift 18s ease-in-out infinite alternate;transform-origin:center;transform-box:fill-box}.musique .blobs path:nth-child(2n){animation-duration:23s;animation-direction:alternate-reverse}@keyframes drift{to{transform:translate(4%,3%) rotate(8deg) scale(1.06)}}}
 
@@ -289,6 +291,11 @@ footer .wrap{padding-block:18px;display:grid;gap:0}
         <h2 id="mus-t" class="wide">Singles</h2>
       </div>
       <div class="singles">
+        <a class="single" data-tone="phoenix" style="--c:#FF9A5C" href="https://open.spotify.com/track/45ST8hiRh0ascXvn9UAoBX" target="_blank" rel="noopener">
+          <div class="sleeve"><div class="disc"></div><img class="cover" src="img/cover-phoenix.jpg" alt="Pochette de Phoenix : petit bonhomme filaire qui s'envole dans les nuages, une étincelle à la main, fond gris"></div>
+          <div class="single-meta"><h3 class="wide">Phoenix</h3></div>
+          <span class="play" data-en="Listen on Spotify ↗">Écouter sur Spotify ↗</span>
+        </a>
         <a class="single" data-tone="sparks" style="--c:var(--red)" href="https://open.spotify.com/track/518f4ikpfWhjFWcb0ji1Oq" target="_blank" rel="noopener">
           <div class="sleeve"><div class="disc"></div><img class="cover" src="img/cover-sparks.jpg" alt="Pochette de Sparks : silhouette dont le visage projette des faisceaux de lumière, fond rouge"></div>
           <div class="single-meta"><h3 class="wide">Sparks</h3></div>
@@ -307,7 +314,7 @@ footer .wrap{padding-block:18px;display:grid;gap:0}
       </div>
       <div class="credit">
         <span class="label" data-en="Artwork">Pochettes</span>
-        <p data-en-html="All three covers come from our collaboration with Valentin Lachenaud, an artist from Montmartre. On Instagram &lt;a href=&quot;https://www.instagram.com/vlachenaud/&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;@vlachenaud ↗&lt;/a&gt;">Les trois covers sont issues de la collaboration avec Valentin Lachenaud, artiste de Montmartre. Sur insta <a href="https://www.instagram.com/vlachenaud/" target="_blank" rel="noopener">@vlachenaud ↗</a></p>
+        <p data-en-html="The Sparks, Insane and Rush covers come from our collaboration with Valentin Lachenaud, an artist from Montmartre. On Instagram &lt;a href=&quot;https://www.instagram.com/vlachenaud/&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;@vlachenaud ↗&lt;/a&gt;">Les covers de Sparks, Insane et Rush sont issues de la collaboration avec Valentin Lachenaud, artiste de Montmartre. Sur insta <a href="https://www.instagram.com/vlachenaud/" target="_blank" rel="noopener">@vlachenaud ↗</a></p>
       </div>
     </div>
   </section>
