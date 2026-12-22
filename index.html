@@ -171,6 +171,12 @@ p{margin:0}
 .gig-date span{font-family:var(--f-disp);font-weight:400;text-transform:uppercase;font-size:15px;line-height:1.1}
 .gig-venue h3{font-size:clamp(26px,3.6vw,52px)}
 .gig-venue .label{display:block;margin-top:6px}
+.tour-t{font-size:clamp(24px,2.6vw,36px);margin-bottom:14px}
+.tour-none{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 24px;margin-bottom:clamp(36px,5vw,60px)}
+.tour-none p{max-width:52ch;font-weight:600}
+.tour-none .btn{border-color:var(--ink)}
+.tour-none .btn:hover{background:var(--ink);color:var(--red)}
+.gig-tag{font-family:var(--f-disp);font-size:17px;letter-spacing:.06em;text-transform:uppercase}
 .gig .btn{border-color:var(--ink)}
 .gig .btn:hover{background:var(--ink);color:var(--red)}
 .played{margin-top:40px;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
@@ -315,23 +321,29 @@ footer .wrap{padding-block:18px;display:grid;gap:0}
     <div class="wrap">
       <div class="sec-head">
         <h2 id="dates-t" class="wide">Dates</h2>
-        <p data-en="Upcoming shows. To book us, use the contact at the bottom of the page.">Les prochains concerts. Pour nous faire jouer, passez par le booking en bas de page.</p>
+        <p data-en="Our upcoming and past shows. To book us, use the contact at the bottom of the page.">Nos concerts à venir et passés. Pour nous faire jouer, passez par le booking en bas de page.</p>
       </div>
+      <h3 class="tour-t wide" data-en="Upcoming">À venir</h3>
+      <div class="tour-none">
+        <p data-en="No show announced right now. New dates are announced on Instagram.">Pas de date annoncée pour le moment. Les prochaines seront annoncées sur Instagram.</p>
+        <a class="btn" href="https://www.instagram.com/mondaysparks/" target="_blank" rel="noopener" data-en="Follow us ↗">Nous suivre ↗</a>
+      </div>
+      <h3 class="tour-t wide" data-en="Past shows">Concerts passés</h3>
       <ol class="tour">
-        <li class="gig">
-          <div class="gig-date"><b>10</b><span data-en-html="Dec&lt;br&gt;2026">Déc<br>2026</span></div>
-          <div class="gig-venue"><h3 class="wide">La Mécanique Ondulatoire</h3><span class="label">Paris</span></div>
-          <a class="btn" href="https://www.instagram.com/mondaysparks/" target="_blank" rel="noopener" data-en="Info ↗">Infos ↗</a>
-        </li>
-        <li class="gig">
+        <li class="gig past">
           <div class="gig-date"><b>19</b><span data-en-html="Dec&lt;br&gt;2026">Déc<br>2026</span></div>
           <div class="gig-venue"><h3 class="wide">Supersonic</h3><span class="label">Paris</span></div>
-          <a class="btn" href="https://www.instagram.com/mondaysparks/" target="_blank" rel="noopener" data-en="Info ↗">Infos ↗</a>
+          <span class="gig-tag" data-en="Played ✓">Joué ✓</span>
+        </li>
+        <li class="gig past">
+          <div class="gig-date"><b>10</b><span data-en-html="Dec&lt;br&gt;2026">Déc<br>2026</span></div>
+          <div class="gig-venue"><h3 class="wide">La Mécanique Ondulatoire</h3><span class="label">Paris</span></div>
+          <span class="gig-tag" data-en="Played ✓">Joué ✓</span>
         </li>
       </ol>
       <div class="played">
         <span class="label" data-en="They trusted us">Ils nous ont fait confiance</span>
-        <span class="chip">Supersonic</span><span class="chip">Les Disquaires</span><span class="chip">La Java</span><span class="chip">Klub</span><span class="chip">La Maz</span>
+        <span class="chip">Supersonic</span><span class="chip">La Mécanique Ondulatoire</span><span class="chip">Les Disquaires</span><span class="chip">La Java</span><span class="chip">Klub</span><span class="chip">La Maz</span>
       </div>
     </div>
   </section>
